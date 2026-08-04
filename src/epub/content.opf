@@ -37,7 +37,7 @@
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2005008170</meta>
 		<meta property="schema:genre">Science Fiction</meta>
-		<dc:abstract>An inventor builds an atomic engine which converts matter into energy, but has the unfortunate side-effect of liberating divinity into the world.</dc:abstract>
+		<meta property="schema:abstract">An inventor builds an atomic engine which converts matter into energy, but has the unfortunate side-effect of liberating divinity into the world.</meta>
 		<dc:description>
 			&lt;p&gt;The Czech writer &lt;a href="https://standardebooks.org/ebooks/karel-capek"&gt;Karel Čapek&lt;/a&gt; wrote his novel &lt;i&gt;Továrna na absolutno&lt;/i&gt; in 1922. It was translated into English and published by Macmillan in 1927 as &lt;i&gt;The Absolute at Large&lt;/i&gt;. The novel is a satirical piece of science fiction, and starts with the invention of an “atomic engine” in the future year 1943 which can convert matter directly into energy. Such engines can operate machinery for months from a single bucket of coal. But the inventor quickly discovers that his engine has an unfortunate side-effect: It generates pure divinity as a waste product. The consequences of the wide-spread adoption of the new engines therefore gives rise to unexpected complications in human society. The novel is full of sardonic but incisive comments on society, capitalism and religion.&lt;/p&gt;
 		</dc:description>

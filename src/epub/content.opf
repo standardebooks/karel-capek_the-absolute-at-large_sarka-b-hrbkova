@@ -31,9 +31,9 @@
 		<dc:title id="title">The Absolute at Large</dc:title>
 		<meta property="file-as" refines="#title">Absolute at Large, The</meta>
 		<dc:subject id="subject-1">Science fiction, Czech</dc:subject>
-		<dc:subject id="subject-2">Satire, Czech</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh86004967</meta>
+		<dc:subject id="subject-2">Satire, Czech</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2005008170</meta>
 		<meta property="schema:genre">Science Fiction</meta>
